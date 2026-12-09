@@ -13,8 +13,13 @@
 }
 
 html {
-    scroll-behavior: smooth
+  scroll-behavior: smooth;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
+
 
 body {
   margin: 0;
@@ -26,15 +31,154 @@ body {
   line-height: 1.6;
 }
 
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  padding-right: 20px;
+  background-color: #171b25;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  /* Espacio uniforme entre cada opción */
+}
+
+
+nav-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 a {
   color: inherit;
   text-decoration: none;
 }
+
 .site-footer {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    padding: 16px 5%
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 5%
 }
+
+html {}
+
+.services {
+  margin-top: 50px;
+}
+.about {
+  display: flex;
+  align-items: center;       
+  justify-content: space-between;
+  gap: 48px;                
+  max-width: 1140px;
+  margin: 0 auto;
+  margin-top: 100px;          
+  padding: 60px 20px;
+}
+
+.about-texto {
+  flex: 1;                   
+}
+
+.hero-art {
+  flex: 1;                
+  display: flex;
+  justify-content: flex-end; 
+}
+
+.hero-art img {
+  width: 100%;
+  max-width: 480px;          
+  height: auto;
+  border-radius: 16px;      
+  display: block;
+}
+
+.service-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 64px;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+
+.service-layout > div,
+.service-layout > .service-list {
+  flex: 1;
+}
+
+.sr-only {
+  display: none;
+}
+
+.newsletter-form {
+  justify-content: center;
+  display: flex;
+  max-width: 420px;
+  background: #16181f;
+  border: 1px solid #a3e635;
+  border-radius: 50px;
+  padding: 4px;
+  
+}
+
+.newsletter-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 10px 16px;
+  color: white;
+}
+
+.newsletter-form button {
+  background: #d4f86b;
+  color: #111319;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.faq-form label {
+  display: none;
+}
+
+.faq-form {
+  display: flex;
+  max-width: 420px;
+  background: #16181f;
+  border: 1px solid #a3e635;
+  border-radius: 50px;
+  padding: 4px;
+}
+
+.faq-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 10px 16px;
+  color: white;
+}
+
+.faq-form button {
+  background: #d4f86b;
+  color: #111319;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+

@@ -9,18 +9,16 @@
   <body>
     <!-- Cabecera-->
     <nav class="navbar">
-    <div class="logo">
-        Software
-    </div>
+      <div class="logo">Software</div>
 
-    <div class="nav-links">
+      <div class="nav-links">
         <a href="#cont-principal">Home</a>
         <a href="#about">About Us</a>
-        <a href="#">Service</a>
-        <a href="#">Testimonials</a>
-        <a href="#">Pricing</a>
-    </div>
-</nav>
+        <a href="#services">Service</a>
+        <a href="#testim">Testimonials</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+    </nav>
 
     <!--Contenido principal-->
     <main id="cont-principal">
@@ -28,9 +26,11 @@
         <div class="container hero-content">
           <p class="eyebrow">Auditoría de software</p>
           <h1 id="hero-title">
-            <span>Smart solutions for growth</span>Your Business Online</h1>
+            <span>Smart solutions for growth</span>Your Business Online
+          </h1>
           <p class="hero-copy">
-           Lorem ipsum dolor sit, amet consectetur adipisicing elit. Modi natus, cum delectus aspernatur ex nam!
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Modi
+            natus, cum delectus aspernatur ex nam!
           </p>
           <form class="newsletter-form" action="#faq" method="get">
             <label class="sr-only" for="hero-email">Your email</label>
@@ -48,8 +48,23 @@
           </form>
         </div>
       </section>
-      <!--sección servicios-->
-        <section class="section services" id="services" aria-labelledby="services-title">
+      <!--sobre nosotros-->
+      <section class="about" id="about">
+  <div class="about-texto">
+    <p>About Us</p>
+    <h2>The Best Place To Audit Your Software</h2>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt id
+      quasi accusamus ullam. Ullam iste consectetur voluptatibus laboriosam,
+      sed nostrum.
+    </p>
+  </div>
+    <div class="hero-art">
+    <img src="./assets/img/Pasted image.png" alt="Persona auditando software en pantallas" />
+  </div>
+</section>
+    <!--sección servicios-->
+      <section class="section services" id="services" aria-labelledby="services-title">
         <div class="container service-layout">
           <div>
             <p class="eyebrow">How it works</p>
@@ -57,56 +72,159 @@
               We Support Our Partner All OVer The World
             </h2>
             <p>
-              Startups, agencies, and IT departments rely on us to keep 
-              their software in good shape as they grow.
+              Startups, agencies, and IT departments rely on us to keep their
+              software in good shape as they grow.
             </p>
           </div>
           <ul class="service-list">
             <li>
               <span class="service-icon" aria-hidden="true">↗</span>
               <div>
-                <h3>Publicación</h3>
+                <h3>Publishing</h3>
                 <p>
-                  Planea, revisa y publica cada versión con controles de calidad
-                  automáticos.
+                  Plan, colaborate, and publishing yur contetn that drives
+                  meaningful engagement and growth for your barnd
                 </p>
               </div>
             </li>
             <li>
               <span class="service-icon" aria-hidden="true">◔</span>
               <div>
-                <h3>Analítica</h3>
+                <h3>Analytics</h3>
                 <p>
-                  Mide el rendimiento de tu aplicación y recibe reportes fáciles
-                  de entender.
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Dolor laudantium dolore odio ex, inventore ipsam.
                 </p>
               </div>
             </li>
             <li>
               <span class="service-icon" aria-hidden="true">⌘</span>
               <div>
-                <h3>Acompañamiento</h3>
+                <h3>Engagement</h3>
                 <p>
-                  Un auditor asignado resuelve tus dudas y revisa contigo cada
-                  hallazgo.
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Corrupti, non?
                 </p>
               </div>
             </li>
           </ul>
         </div>
       </section>
-      <!--sobre nosotros-->
-      <section class="about" id="about">
-        <div>
-            <p>About Us</p>
-            <h2>The Best Place To Audit Your software</h2>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt id quasi accusamus ullam. Ullam iste consectetur voluptatibus laboriosam, sed nostrum.
+
+      <section aria-label="ayuda">
+        <!--Columna prguntas frecuentes-->
+        <div arial aria-label="preguntas frecuentes">
+             <details>
+                <summary>How do i sign up for the project?</summary>
+            <p>
+             Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro aperiam earum esse laudantium vero rem animi, dolorum obcaecati minus repellat.
+            </p>
+             </details>
+            
         </div>
+        <details>
+      <summary>What thing that i should prepare before starting?</summary>
+      <p>
+        Ten listos los objetivos principales de tu proyecto, tus tiempos
+        estimados y cualquier referencia o material base.
+      </p>
+    </details>
+
+    <details>
+      <summary>Does my company need help for marketing advices?</summary>
+      <p>
+        Depende de la etapa de tu empresa; podemos evaluar tus necesidades y
+        recomendarte el apoyo más adecuado.
+      </p>
+    </details>
+  </div>
+
+  <!-- Columna derecha: Boletín / Contacto -->
+  <div>
+    <h2 id="ayuda-titulo">How We Can Help You?</h2>
+    <p>
+      Follow our newsletter. We will regulary update our latest project and
+      availability.
+    </p>
+
+<section class="testimonials" id="testim">
+  <div class="container">
+    <!-- Cabecera de la sección: título a la izquierda y flechas a la derecha -->
+    <div class="testimonials-header">
+      <div>
+        <span class="eyebrow">Testimonials</span>
+        <h2>What Our Client Said About Us</h2>
+      </div>
+
+      <div class="slider-buttons">
+        <button type="button" class="btn-prev" aria-label="Anterior">←</button>
+        <button type="button" class="btn-next active" aria-label="Siguiente">→</button>
+      </div>
+    </div>
+
+    <!-- Tarjetas de testimonios -->
+    <div class="testimonials-grid" id="testimonials">
+      <article class="testimonial-card featured">
+        <div class="client-info">
+            <h3>Amelia Joseph</h3>
+            <span>Chief Manager</span>
+          </div>
+        </div>
+        <p>
+          My vision came alive effortlessly. Their blend of casual and
+          professional approach made the process a breeze. Creativity flowed,
+          and the results were beyond my expectations.
+        </p>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="client-info">
+            <h3>Jacob Joshua</h3>
+            <span>Chief Manager</span>
+          </div>
+        </div>
+        <p>
+          I found the digital expertise I needed. Their creative-professional
+          balance exceeded expectations. Friendly interactions, exceptional
+          outcomes. For digital enchantment, it's got to be Embrace!
+        </p>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="client-info">
+            <h3>Jacob Joshua</h3>
+            <span>Chief Manager</span>
+          </div>
+        </div>
+        <p>
+          Embrace really nails it! Creative and approachable style. They're where
+          artistry meets strategy. Thrilled with the results achieved!
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<form class="faq-form" action="#" method="post">
+  <label for="correo-newsletter">Correo electrónico</label>
+  <input
+    id="correo-newsletter"
+    name="email"
+    type="email"
+    placeholder="example@gmail.com"
+    required
+  />
+  <button type="submit">Signup</button>
+</form>
+  </div>
         
+    
+
       </section>
+
     </main>
     <footer class="site-footer">
-      <a class="logo" href="#inicio">hoja<span>+</span></a>
+      <a class="logo" href="#inicio"><span>Derechos reservados</span></a>
       <p>Compra con propósito · 2026</p>
       <a href="#cont-principal">Volver arriba</a>
     </footer>
