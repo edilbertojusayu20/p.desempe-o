@@ -6,6 +6,15 @@ Edilberto Jusayu
 
 ## Clan: Van Rossum
 
+## enlace repositorio:
+
+https://github.com/edilbertojusayu20/p.desempe-o.git
+
+## enlace pages:
+
+https://edilbertojusayu20.github.io/p.desempe-o/
+
+
 
 
 
