@@ -1,0 +1,13 @@
+:root {
+  --bg: #0d121c;
+  --panel: #151d2a;
+  --panel-2: #1c2333;
+  --footer: #111a28;
+  --accent: #d6f98a;
+  --text: #fff;
+  --muted: #fefefe;
+  --line: rgba(255, 255, 255, .1);
+  --content: 1160px;
+  --pill: 999px;
+  --card: 22px;
+}

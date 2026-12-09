@@ -4,29 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Vallhala</title>
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <header class="site-header" id="home">
-          <a class="brand" href="#home" aria-label="Valhalla, inicio"
-            ><span class="brand-mark">V</span> valhalla<span class="brand-dot"
-              >.</span
-            ></a
-          >
-          <nav aria-label="Navegación principal">
-            <a href="#home">Inicio</a><a href="#about">Nosotros</a
-            ><a href="#services">Servicios</a
-            ><a href="#testimonials">Testimonios</a><a href="#faq">Preguntas</a>
-          </nav>
-          <a class="header-cta" href="#contact"
-            >Hablemos <span aria-hidden="true">↗</span></a
-          >
-        </header>
+    <!-- Cabecera-->
+    <header class="site-header">
+      <nav aria-label="Navegación principal">
+        <a href="#home">Productos</a><a href="#nosotros">Nosotros</a>
       </nav>
     </header>
-    <main>
-      <section></section>
-    </main>
+
+    <!--Contenido principal-->
+    <main id="cont-principal">
+      <section class="hero section" aria-labelledby="hero-title">
+        <div class="container hero-content">
+          <p class="eyebrow">Auditoría de software</p>
+          <h1 id="hero-title"><span>Soluciones inteligentes para hacer crecer</span> tu negocio en línea</h1>
+          <p class="hero-copy">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+          <form class="newsletter-form" action="#faq" method="get">
+            <label class="sr-only" for="hero-email">Correo electrónico</label>
+            <input id="hero-email" name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+            <button type="submit">Suscribirme <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+      </section>
   </body>
 </html>
