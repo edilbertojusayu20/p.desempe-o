@@ -15,6 +15,10 @@ https://github.com/edilbertojusayu20/p.desempe-o.git
 https://edilbertojusayu20.github.io/p.desempe-o/
 
 
+## uso de la IA.
 
+En la mayor parte se usó en diseño de estilo.
+
+## no se usa libreria o frameworks de estilos.
 
 
